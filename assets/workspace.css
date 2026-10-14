@@ -1,0 +1,45 @@
+:root{color-scheme:light;--ink:#183249;--muted:#627789;--accent:#0b7285;--line:#dce6ed}
+body{background:#f3f6f8;color:var(--ink);line-height:1.65}
+#app header{background:#142e42;box-shadow:none;border-bottom:4px solid #35c3b0}
+#app header h1{font-size:clamp(1rem,2vw,1.45rem);line-height:1.5;max-width:850px}
+#app main{max-width:1360px}
+#app main>section:not(.workspace-intro){border-color:var(--line);border-radius:16px;box-shadow:0 3px 12px #17334b05}
+#app h2,#app h3{letter-spacing:-.025em}
+#app button{transition:background-color .15s,box-shadow .15s;min-height:42px}
+#app button:focus-visible,#app input:focus-visible,#app select:focus-visible,#app summary:focus-visible,#app [tabindex]:focus-visible{outline:3px solid #0b9bb0;outline-offset:3px}
+#app button:disabled{opacity:.6}
+.workspace-intro{padding:12px 0 6px;display:grid;gap:24px;grid-template-columns:1.4fr 1fr;align-items:center}
+.workspace-intro h2{font-size:clamp(1.6rem,3vw,2.25rem);font-weight:800;margin:6px 0 10px;line-height:1.35}
+.workspace-intro p{color:var(--muted);font-size:14px;max-width:560px}
+.workspace-intro .workspace-eyebrow{font-size:11px;font-weight:800;letter-spacing:.14em;color:var(--accent)}
+.workspace-steps{display:flex;gap:8px;list-style:none;padding:0}
+.workspace-steps li{flex:1;padding:18px 12px;background:#e6eff2;border-radius:12px;color:var(--accent);font-size:12px;font-weight:800}
+.workspace-steps span{display:block;color:var(--ink);font-size:12px;margin-top:8px}
+.workspace-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:14px 0;font-size:13px;color:var(--muted)}
+.workspace-tools label{display:flex;align-items:center;gap:8px}
+.workspace-tools select,.workspace-tools input[type=search]{border:1px solid var(--line);border-radius:8px;padding:9px 12px;background:white;color:var(--ink);min-height:42px;max-width:100%}
+.workspace-tools input[type=checkbox]{accent-color:var(--accent)}
+.workspace-button{padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:white;font-weight:600;color:var(--accent)}
+.workspace-button:hover{background:#e6f5f4;border-color:#78bdb7}
+.workspace-notice{font-size:13px;color:var(--muted);min-height:22px;margin:8px 0}
+.workspace-empty{padding:24px;text-align:center;color:var(--muted);background:#f6f8fa;border-radius:10px}
+[hidden],#complexList label[hidden],tr[hidden]{display:none!important}
+#complexList{background:#fbfcfd;border-color:var(--line);padding:10px;gap:5px;max-height:360px}
+#complexList label{padding:10px 8px;border-radius:8px;align-items:start;font-size:13px}
+#complexList label:has(input:checked){background:#e4f3f1;color:#075b66;font-weight:600}
+#complexList input{margin-top:4px;accent-color:var(--accent);width:16px;height:16px;flex-shrink:0}
+#drop{background:#f5fafc;border-color:#adc9d5;padding:32px;border-radius:12px}
+#btnAnalyze{background:var(--accent);box-shadow:0 4px 12px #0b728522}
+#btnAnalyze:disabled{background:#8295a4}
+#results table th{background:#edf3f6;font-weight:700;color:#496373}
+#results table td{padding-top:14px;padding-bottom:14px}
+#results tbody tr:nth-child(even){background:#f8fafb}
+#results tbody tr:hover{background:#e7f3f4}
+.result-tools{padding:14px;border:1px solid var(--line);border-radius:12px;background:#f8fafb}
+#loginForm{border-radius:18px!important;border-color:var(--line)!important;box-shadow:0 12px 50px #19394f10!important}
+body:has(#loginForm){background:radial-gradient(ellipse at 20% 20%,#dceff1,transparent 55%),#f4f7fa}
+.dialog-open{overflow:hidden}
+.skip-link{position:fixed;left:16px;top:-100px;background:white;color:var(--ink);padding:12px;z-index:9999;border-radius:8px}
+.skip-link:focus{top:12px}
+@media(max-width:640px){.workspace-intro{grid-template-columns:1fr;gap:16px}.workspace-steps li{padding:12px 8px}.workspace-tools{gap:8px}.workspace-tools label:not(.workspace-check){width:100%}.workspace-tools label>input[type=search]{width:100%}.workspace-tools select{flex:1}.workspace-button{flex:1;font-size:12px}#app main>section:not(.workspace-intro){padding:18px}#drop{padding:24px 12px}#app main{padding:16px}#results table{font-size:12px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
